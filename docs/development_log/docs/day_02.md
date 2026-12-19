@@ -1,4 +1,4 @@
-# 02 — Data Ingestion & Database Foundation
+# Day 02 — Data Ingestion & Database Foundation
 
 Date: December 17–18, 2026
 
