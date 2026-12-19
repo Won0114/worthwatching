@@ -1,6 +1,5 @@
 # Day 02 — Data Ingestion & Database Foundation
 
-Date: December 17–18, 2026
 
 ## Objectives
 - Establish a reproducible data ingestion workflow.
